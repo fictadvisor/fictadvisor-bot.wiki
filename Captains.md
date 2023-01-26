@@ -1,5 +1,5 @@
 # Navigation
-- [Надіслати запит на становлення супергероем](#post-apiv1captainsbroadcastpending)
+- [Надіслати запит на становлення старостою](#post-apiv1captainsbroadcastpending)
 # Endpoints
 ### `POST /api/v1/captains/broadcastPending`
 **Authorization**

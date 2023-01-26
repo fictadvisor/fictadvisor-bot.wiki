@@ -9,11 +9,19 @@
 **Request options**
 ```ts
 {
-    id: string
-    telegramId: number
-    firstName: number
-    middleName: string
-    lastName: string
-    groupCode: string
+  body: {
+    id: string,
+    telegramId: number,
+    firstName: string,
+    middleName: string,
+    lastName: string,
+    groupCode: string,
+  }
+}
+```
+**Response body**
+```ts
+{
+  message: string
 }
 ```

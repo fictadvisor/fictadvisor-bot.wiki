@@ -1,5 +1,5 @@
 # Navigation
-- [Надіслати запит на становлення студентом](#post-apiv1captainsbroadcastpending)
+- [Надіслати запит на становлення студентом](#post-apiv1studentsbroadcastpending)
 # Endpoints
 ### `POST /api/v1/students/broadcastPending`
 **Authorization**

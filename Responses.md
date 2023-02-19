@@ -1,0 +1,26 @@
+# Navigation
+- [Надіслати запит на підтвердження відгуку](#post-apiv1responsesbroadcastpending)
+# Endpoints
+### `POST /api/v1/responses/broadcastPending`
+**Authorization**
+```ts
+Token <Bot Token>
+```
+**Request options**
+```ts
+{
+  body: {
+    disciplineTeacherId: string,
+    subject: string,
+    teacher: string,
+    userId: string,
+    response: string,
+  }
+}
+```
+**Response body**
+```ts
+{
+  message: string
+}
+```

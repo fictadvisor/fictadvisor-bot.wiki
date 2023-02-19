@@ -7,3 +7,4 @@ The documentation consists of a list of endpoints implemented in this API. For e
 - [Captains](https://github.com/fictadvisor/fictadvisor-bot/wiki/Captains)
 - [Students](https://github.com/fictadvisor/fictadvisor-bot/wiki/Students)
 - [Superheroes](https://github.com/fictadvisor/fictadvisor-bot/wiki/Superheroes)
+- [Responses](https://github.com/fictadvisor/fictadvisor-bot/wiki/Responses)

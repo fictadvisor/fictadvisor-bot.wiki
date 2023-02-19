@@ -4,7 +4,7 @@
 ### `POST /api/v1/responses/broadcastPending`
 **Authorization**
 ```ts
-Token <Bot Token>
+Telegram <Bot Token>
 ```
 **Request options**
 ```ts

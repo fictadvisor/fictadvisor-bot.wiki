@@ -12,7 +12,7 @@ Token <Bot Token>
   body: {
     disciplineTeacherId: string,
     subject: string,
-    teacher: string,
+    teacherName: string,
     userId: string,
     response: string,
   }
